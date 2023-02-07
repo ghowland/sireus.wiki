@@ -1,5 +1,5 @@
 # sireus
-<img align="right" width="30%" src="[docs/images/sireus_logo.png](https://github.com/ghowland/sireus/blob/main/docs/images/sireus_logo.png)">
+<img align="right" width="30%" src="https://github.com/ghowland/sireus/blob/main/docs/images/sireus_logo.png">
 
 ## Sireus - SRE Utility System
 ### Dynamic Bot manager for executing SRE and DevOps commands conditionally
@@ -10,7 +10,7 @@ Replaces cron jobs, Jenkins, Nagios, or other less sophisticated execution metho
 
 Sireus is a Decision System, made to collect information from Monitoring or other data sources, and make a decision on which action to execute, if any action should be executed.
 
-<img width="70%" src="[docs/images/sireus_stack_pos_exec.png](https://github.com/ghowland/sireus/blob/main/docs/images/sireus_stack_pos_exec.png)" alt="Sireus Stack Position">
+<img width="70%" src="https://github.com/ghowland/sireus/blob/main/docs/images/sireus_stack_pos_exec.png" alt="Sireus Stack Position">
 
 ### Table of Contents
 
